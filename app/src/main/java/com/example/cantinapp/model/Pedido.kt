@@ -13,7 +13,6 @@ data class LineaPedido(
 
     )
 
-
 data class Pedido(
     val idPedido: String = "",
     val idUsuario: String = "",
@@ -25,4 +24,6 @@ data class Pedido(
     val fechaCreacion: Timestamp? = null,
     val lineas: List<LineaPedido> = emptyList()
 )
+
+
 

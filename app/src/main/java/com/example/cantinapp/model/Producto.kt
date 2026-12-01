@@ -16,3 +16,5 @@ data class Producto(
     val alergenos: List<String> = emptyList()
 )
 
+
+
